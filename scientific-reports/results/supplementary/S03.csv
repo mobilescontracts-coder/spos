@@ -1,0 +1,9 @@
+case,screen,recovery,initially_short,repaired,residual,completion_pct,complete_runs
+S5,Off,Off,2860,0,2860,64.24921875,0
+S5,On,Off,3797,0,3797,52.53671875,0
+S5,Off,On,2876,2875,1,99.98671875,19
+S5,On,On,3851,3849,2,99.97421875,18
+S6,Off,Off,3585,0,3585,55.1859375,0
+S6,On,Off,4436,0,4436,44.54921875,0
+S6,Off,On,3533,3530,3,99.96171875,17
+S6,On,On,4379,4375,4,99.94921875,16

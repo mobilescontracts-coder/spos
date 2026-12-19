@@ -1,0 +1,29 @@
+figure,panel,metric,unit,series,x_name,x_value,estimate,ci_low,ci_high,rq2_case,scenario,owners,shards,offers_per_epoch,epochs,n_seeds,seed_first,seed_last,bootstrap_seed
+3,a,credits_pct,percent,Unlinked keys,keys,1,1.7858072917,1.7089811198,1.8681022135,125,S3,64,4,64,200,20,4101,4120,74011
+3,a,credits_pct,percent,Unlinked keys,keys,2,3.482421875,3.3846321615,3.5867252604,126,S3,64,4,64,200,20,4101,4120,74011
+3,a,credits_pct,percent,Unlinked keys,keys,4,6.7295572917,6.6143229167,6.8415364583,127,S3,64,4,64,200,20,4101,4120,74011
+3,a,credits_pct,percent,Exact linkage,keys,1,1.7858072917,1.7089811198,1.8681022135,128,S3,64,4,64,200,20,4101,4120,74011
+3,a,credits_pct,percent,Exact linkage,keys,2,1.7858072917,1.7089811198,1.8681022135,129,S3,64,4,64,200,20,4101,4120,74011
+3,a,credits_pct,percent,Exact linkage,keys,4,1.7858072917,1.7089811198,1.8681022135,130,S3,64,4,64,200,20,4101,4120,74011
+3,b,focal_seats_pct,percent,S2,transformation,Neither,5.446875,5.353125,5.521875,39,S2,64,4,64,100,20,4101,4120,74011
+3,b,focal_seats_pct,percent,S2,transformation,Cap,2.284375,2.1625,2.40625,41,S2,64,4,64,100,20,4101,4120,74011
+3,b,focal_seats_pct,percent,S2,transformation,Square root,3.478125,3.34375,3.603125,40,S2,64,4,64,100,20,4101,4120,74011
+3,b,focal_seats_pct,percent,S2,transformation,Both,1.878125,1.746875,2.003125,2,S2,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S1,0,0,0,1,S1,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S2,0.52067032225,0.5189353468,0.52240685081,2,S2,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S3,0.52067032225,0.5189353468,0.52240685081,3,S3,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S4,0.52067032225,0.5189353468,0.52240685081,4,S4,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S5,0.067207898622,0.065700106852,0.068656845393,5,S5,64,4,64,100,20,4101,4120,74011
+3,c,opening_gini,coefficient,Opening,scenario,S6,0.067207898622,0.065700106852,0.068656845393,6,S6,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S1,0.10804656661,0.10415808491,0.11181412739,1,S1,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S2,0.15119692227,0.14754897784,0.15463368221,2,S2,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S3,0.16769459852,0.16404564014,0.17125690763,3,S3,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S4,0.13400088155,0.13082507618,0.13728707972,4,S4,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S5,0.24424825277,0.23500143686,0.25309506456,5,S5,64,4,64,100,20,4101,4120,74011
+3,c,closing_gini,coefficient,After 100 epochs,scenario,S6,0.28053267577,0.27110431748,0.2903535656,6,S6,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S1,25,25,25,1,S1,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S2,25,25,25,2,S2,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S3,24.615384615385,24.615384615385,24.615384615385,3,S3,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S4,25,25,25,4,S4,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S5,21.896875,21.7703125,22.0171875,5,S5,64,4,64,100,20,4101,4120,74011
+3,d,paid_key_pct,percent,Paid key-epochs,scenario,S6,21.89375,21.76953125,22.00859375,6,S6,64,4,64,100,20,4101,4120,74011

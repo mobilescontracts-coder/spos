@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite the version of this SPoS software and simulation data that you used. The related manuscript is identified in README.md."
+type: software
+title: "SPoS models, simulation data and analysis for mobile smart contract validation"
+version: "1.0.0"
+doi: "10.5281/zenodo.25243072"
+url: "https://github.com/mobilescontracts-coder/spos"
+authors:
+  - family-names: Deval
+    given-names: Vipin
+  - family-names: Dwivedi
+    given-names: Vimal
+  - family-names: Norta
+    given-names: Alex
+  - family-names: Draheim
+    given-names: Dirk
+keywords:
+  - proof of stake
+  - Colored Petri Nets
+  - mobile validation
+  - smart contracts
+  - sharding
+  - committee concentration
+  - reproducible simulation

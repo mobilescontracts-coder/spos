@@ -1,0 +1,7 @@
+page,transition,guard
+P03_Public_Election_and_Recovery,T_AcceptPrimary,[not (needsRecovery cxPlan)]
+P03_Public_Election_and_Recovery,T_RecoverShortfall,[needsRecovery cxPlan]
+P03_Public_Election_and_Recovery,T_BindDeviceContext,"[matchingJob(cxJob,cxPlan)]"
+P05_Epoch_Accounting_and_Feedback,T_SettleEpoch,[fullAcc cxAcc]
+P05_Epoch_Accounting_and_Feedback,T_OpenNextEpoch,[#ep cxBase <= #epochs (#cfg cxBase)]
+P05_Epoch_Accounting_and_Feedback,T_EndRun,[#ep cxBase > #epochs (#cfg cxBase)]

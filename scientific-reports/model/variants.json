@@ -1,0 +1,281 @@
+[
+  {
+    "name": "SPoS_Issuance.cpn",
+    "sha256": "aa1d1155f9c60403e387123050d32bf5bc2c450db355d24e0af7be8d352afcd9",
+    "token": "1`capcase(1000,6,0)"
+  },
+  {
+    "name": "SPoS_LW.cpn",
+    "sha256": "e9b6080a51b4e2d4df3e0b00501ca3026a354e4b4c9a4596cadc0c2c6136857e",
+    "token": "1`lwcase(15,0)",
+    "edits": [
+      [
+        130,
+        132,
+        "          </record>\n          <layout>colset CONF = record seed:INT * epochs:INT * nshards:INT * nval:INT * ntx:INT * scen:INT * split:INT * linked:BOOL * capon:BOOL * compon:BOOL * screen:BOOL * recover:BOOL * policy:INT * k:INT * lanes:INT * cred:BOOL * leak:INT * merge:INT * invalid:INT * profile:INT * mobile:INT * retries:INT * reward:INT;</layout>\n"
+      ],
+      [
+        602,
+        604,
+        "          </record>\n          <layout>colset RULES = record seed:INT * nshards:INT * capon:BOOL * compon:BOOL * screen:BOOL * recover:BOOL * policy:INT * k:INT;</layout>\n"
+      ],
+      [
+        859,
+        860,
+        "  capon=true, compon=true, screen=true, recover=true, policy=0, k=4, lanes=1, cred=false, leak=0, merge=0, invalid=0, profile=0, mobile=1, retries=2, reward=1};\n"
+      ],
+      [
+        882,
+        884,
+        " if (#mobile c=0 orelse #mobile c=1) andalso #reward c&gt;=0 andalso #reward c&lt;=2 andalso\n"
+      ],
+      [
+        1059,
+        1060,
+        " let val rules:RULES = {seed= #seed c,nshards= #nshards c,capon= #capon c,\n"
+      ],
+      [
+        1068,
+        1069,
+        "  capon=true, compon=true, screen=true, recover=true, policy=0, k=4, lanes=1, cred=false, leak=0, merge=0, invalid=0, profile=0, mobile=1, retries=2, reward=1};\n"
+      ],
+      [
+        1091,
+        1093,
+        " if (#mobile c=0 orelse #mobile c=1) andalso #reward c&gt;=0 andalso #reward c&lt;=2 andalso\n"
+      ],
+      [
+        1268,
+        1269,
+        " let val rules:RULES = {seed= #seed c,nshards= #nshards c,capon= #capon c,\n"
+      ],
+      [
+        1273,
+        1275,
+        " in {cfg=rules,ep=ep,sid=sid,vals=List.map expose vals} end;</layout></ml>\n"
+      ],
+      [
+        1344,
+        1345,
+        "  let val s = if #capon cfg then Real.min(total,1000.0) else total\n"
+      ],
+      [
+        1593,
+        1594,
+        "  let val s = if #capon cfg then Real.min(total,1000.0) else total\n"
+      ],
+      [
+        1775,
+        1777,
+        "fun selectTask (j:JOB) = bindPlan(j,publicPlan(publicJob j));</layout></ml>\n"
+      ],
+      [
+        1792,
+        1793,
+        "(* Mode 1 pays six units per completed slot. Mode 2 allocates the same 18\n"
+      ],
+      [
+        1796,
+        1797,
+        "fun slotAmount (rule:int, pool:int, slot:int, bonus:int, basis:int, weights:int vector) =\n"
+      ],
+      [
+        1798,
+        1799,
+        " else if rule=1 then 6\n"
+      ],
+      [
+        1993,
+        1994,
+        "              {slot=slot,key=key,amt=slotAmount(#reward cfg,pool,slot,bonus,balance,weights)}\n"
+      ],
+      [
+        2093,
+        2094,
+        "                   (#reward cfg=0 orelse List.foldl (fn (p:DUTY,a)=&gt;a+ #amt p) 0 (#duties c)=18))\n"
+      ],
+      [
+        2096,
+        2097,
+        "               in slotAmount(#reward cfg,pool,slot,Array.sub(bon,k),lowBonusBasis v,weights) end\n"
+      ],
+      [
+        2187,
+        2188,
+        "(* Mode 1 pays six units per completed slot. Mode 2 allocates the same 18\n"
+      ],
+      [
+        2191,
+        2192,
+        "fun slotAmount (rule:int, pool:int, slot:int, bonus:int, basis:int, weights:int vector) =\n"
+      ],
+      [
+        2193,
+        2194,
+        " else if rule=1 then 6\n"
+      ],
+      [
+        2388,
+        2389,
+        "              {slot=slot,key=key,amt=slotAmount(#reward cfg,pool,slot,bonus,balance,weights)}\n"
+      ],
+      [
+        2488,
+        2489,
+        "                   (#reward cfg=0 orelse List.foldl (fn (p:DUTY,a)=&gt;a+ #amt p) 0 (#duties c)=18))\n"
+      ],
+      [
+        2491,
+        2492,
+        "               in slotAmount(#reward cfg,pool,slot,Array.sub(bon,k),lowBonusBasis v,weights) end\n"
+      ],
+      [
+        2582,
+        2583,
+        "  {seed= #seed defaultConfig, epochs=horizon, nshards=shards, nval= #nval defaultConfig, ntx= #ntx defaultConfig, scen= #scen defaultConfig, split= #split defaultConfig, linked= #linked defaultConfig, capon= #capon defaultConfig, compon= #compon defaultConfig, screen= #screen defaultConfig, recover= #recover defaultConfig, policy= #policy defaultConfig, k= #k defaultConfig, lanes= #lanes defaultConfig, cred= #cred defaultConfig, leak= #leak defaultConfig, merge= #merge defaultConfig, invalid= #invalid defaultConfig, profile= #profile defaultConfig, mobile= #mobile defaultConfig, retries= #retries defaultConfig, reward= #reward defaultConfig};\n"
+      ],
+      [
+        2584,
+        2586,
+        "  {seed= #seed defaultConfig, epochs=horizon, nshards=shards, nval= #nval defaultConfig, ntx= #ntx defaultConfig, scen= #scen defaultConfig, split= #split defaultConfig, linked= #linked defaultConfig, capon= #capon defaultConfig, compon= #compon defaultConfig, screen= #screen defaultConfig, recover= #recover defaultConfig, policy= #policy defaultConfig, k= #k defaultConfig, lanes= #lanes defaultConfig, cred= #cred defaultConfig, leak= #leak defaultConfig, merge= #merge defaultConfig, invalid= #invalid defaultConfig, profile= #profile defaultConfig, mobile= #mobile defaultConfig, retries= #retries defaultConfig, reward= #reward defaultConfig};</layout></ml>\n"
+      ],
+      [
+        2925,
+        2926,
+        "       [v0,v1,v2,v3,v4,v5,v6,v7,v8,v9,v10,v11,v12,v13,v14,v15,v16,v17,v18,v19,v20,v21,v22] =&gt; {seed=v0+offset,epochs=v1,nshards=v2,nval=v3,ntx=v4,scen=v5,split=v6,linked=v7=1,capon=v8=1,compon=v9=1,screen=v10=1,recover=v11=1,policy=v12,k=v13,lanes=v14,cred=v15=1,leak=v16,merge=v17,invalid=v18,profile=v19,mobile=v20,retries=v21,reward=v22}\n"
+      ],
+      [
+        3267,
+        3268,
+        "       [v0,v1,v2,v3,v4,v5,v6,v7,v8,v9,v10,v11,v12,v13,v14,v15,v16,v17,v18,v19,v20,v21,v22] =&gt; {seed=v0+offset,epochs=v1,nshards=v2,nval=v3,ntx=v4,scen=v5,split=v6,linked=v7=1,capon=v8=1,compon=v9=1,screen=v10=1,recover=v11=1,policy=v12,k=v13,lanes=v14,cred=v15=1,leak=v16,merge=v17,invalid=v18,profile=v19,mobile=v20,retries=v21,reward=v22}\n"
+      ],
+      [
+        3269,
+        3271,
+        " end;</layout></ml>\n"
+      ],
+      [
+        3284,
+        3285,
+        "     invalid=0, profile=0, mobile=1, retries=2, reward=1} end;<layout>(* Mobile validation study. Change P_RunConfig to 1`lwcase(n,j).\n"
+      ],
+      [
+        3297,
+        3327,
+        "     invalid=0, profile=0, mobile=1, retries=2, reward=1} end;</layout></ml>\n"
+      ],
+      [
+        3356,
+        3357,
+        "          <text tool=\"CPN Tools\" version=\"4.0.1\">1`lwcase(15,0)</text>\n"
+      ]
+    ],
+    "parent": "SPoS_Issuance.cpn"
+  },
+  {
+    "name": "SPoS_RQ2.cpn",
+    "sha256": "09542824ff58201bffcfa2d3f5d6dd54fd28165d651e005f9fc590d3b77c012c",
+    "token": "1`rq2(6,0)",
+    "edits": [
+      [
+        564,
+        566,
+        "          </record>\n          <layout>colset REPORT = record ep:INT * nshards:INT * offered:INT * finalized:INT * receipts:INT * expected:INT * paid:INT * matched:INT * bad:INT * residual:INT * underfilled:INT * rescued:INT * primarySeats:INT * recoveredSeats:INT * ticks:INT * rejected:INT * owners:OWNERS;</layout>\n"
+      ],
+      [
+        2156,
+        2165,
+        "       ticks= !ticks,rejected= !rejects,owners=List.tabulate(nowners,ownerRow)}\n"
+      ],
+      [
+        2551,
+        2560,
+        "       ticks= !ticks,rejected= !rejects,owners=List.tabulate(nowners,ownerRow)}\n"
+      ],
+      [
+        2565,
+        2567,
+        "  in ({cfg=cfg,ep=ep+1,vals=closingVals},report) end;</layout></ml>\n"
+      ],
+      [
+        3265,
+        3292,
+        ""
+      ],
+      [
+        3321,
+        3322,
+        "          <text tool=\"CPN Tools\" version=\"4.0.1\">1`rq2(6,0)</text>\n"
+      ],
+      [
+        6013,
+        6014,
+        "</workspaceElements>\n"
+      ]
+    ],
+    "parent": "SPoS_LW.cpn"
+  },
+  {
+    "name": "SPoS_RQ2_FullRecharge.cpn",
+    "sha256": "5ac1c99fe5eaac007df5cf872acf310c3ddc6c12f2d30ce864d4fb6bafb6d668",
+    "token": "1`rq2(430,0)",
+    "edits": [
+      [
+        969,
+        971,
+        "           (* Counterfactual. Recharge all devices fully between epochs. *)\n           val gain = if epoch=1 then 0 else 100\n"
+      ],
+      [
+        1177,
+        1179,
+        "           (* Counterfactual. Recharge all devices fully between epochs. *)\n           val gain = if epoch=1 then 0 else 100\n"
+      ],
+      [
+        2566,
+        2569,
+        "   425-436 full recharge controls only. *)\n"
+      ],
+      [
+        2570,
+        2873,
+        ""
+      ],
+      [
+        2884,
+        2897,
+        "    \"9101 100 16 512 4096 8 1 0 1 1 1 1 0 4 1 0 0 0 0 0 1 2 1\"];\n"
+      ],
+      [
+        2898,
+        2899,
+        " let val ix = case n of 425 =&gt; 0 | _ =&gt; n-425\n"
+      ],
+      [
+        2908,
+        2911,
+        "   425-436 full recharge controls only. *)\n"
+      ],
+      [
+        2912,
+        3215,
+        ""
+      ],
+      [
+        3226,
+        3239,
+        "    \"9101 100 16 512 4096 8 1 0 1 1 1 1 0 4 1 0 0 0 0 0 1 2 1\"];\n"
+      ],
+      [
+        3240,
+        3241,
+        " let val ix = case n of 425 =&gt; 0 | _ =&gt; n-425\n"
+      ],
+      [
+        3277,
+        3278,
+        "          <text tool=\"CPN Tools\" version=\"4.0.1\">1`rq2(430,0)</text>\n"
+      ]
+    ],
+    "parent": "SPoS_RQ2.cpn"
+  }
+]

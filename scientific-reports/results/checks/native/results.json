@@ -1,0 +1,48 @@
+{
+  "model": "SPoS_Issuance.cpn",
+  "sha256": "aa1d1155f9c60403e387123050d32bf5bc2c450db355d24e0af7be8d352afcd9",
+  "runtime": "Access/CPN 2.2.0",
+  "seed": 12101,
+  "epoch_rows": 300,
+  "owner_rows": 38400,
+  "final_balances": 384,
+  "cases": [
+    {
+      "name": "reference",
+      "run": 1,
+      "stake_cap": 1000,
+      "reward_per_duty": 6,
+      "epochs": 100,
+      "firings": 3701,
+      "completed": 102379,
+      "ticks": 111261,
+      "credits": 1842822,
+      "capped_at_opening_100": 126
+    },
+    {
+      "name": "middle",
+      "run": 301,
+      "stake_cap": 500,
+      "reward_per_duty": 3,
+      "epochs": 100,
+      "firings": 3701,
+      "completed": 102279,
+      "ticks": 111427,
+      "credits": 920511,
+      "capped_at_opening_100": 127
+    },
+    {
+      "name": "low",
+      "run": 141,
+      "stake_cap": 5000,
+      "reward_per_duty": 1,
+      "epochs": 100,
+      "firings": 3701,
+      "completed": 102218,
+      "ticks": 111885,
+      "credits": 306654,
+      "capped_at_opening_100": 11
+    }
+  ],
+  "matching_original_epoch_reports": 100
+}

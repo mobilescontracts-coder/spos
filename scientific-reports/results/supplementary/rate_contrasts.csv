@@ -1,0 +1,3 @@
+contrast,change_pct,ci_low,ci_high
+"512 offers, full vs raw",-0.2650163328,-1.8817764721,1.2163299526
+"4 to 128 shards, speedup of full vs raw, 256 offers per shard",-37.4549913936,-39.6279620115,-35.1368587389
